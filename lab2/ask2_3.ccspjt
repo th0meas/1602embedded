@@ -1,0 +1,19 @@
+[PROJECT]
+Target=ask2_3.hex
+Processor_Text=PIC18F4550
+CCSVersion=5.011
+Compiler=PCH
+[Target Data]
+FileList=ask2_3.c
+[Directories]
+Include=D:\Applications\Proteus\PICC\Devices\;D:\Applications\Proteus\PICC\Drivers\
+[ask2_3.c]
+Type=4
+[mru-list]
+1=ask2_3.c
+[Opened Files]
+1=ask2_3.c
+2=
+[Units]
+Count=1
+1=ask2_3 (main)

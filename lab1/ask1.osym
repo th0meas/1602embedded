@@ -1,0 +1,39 @@
+_RETURN_
+CCP_1
+CCP_1_LOW
+CCP_1_HIGH
+CCP_2
+CCP_2_LOW
+CCP_2_HIGH
+PSP_DATA
+C1OUT
+C2OUT
+PORTB
+PORTD
+
+Project Directory:
+    D:\Embedded\lab1\
+
+Project Files:
+    ask1.c                                                  [06-Mar-26 19:33  CRC=D872A938]
+    main_.h                                                 [21-Mar-20 13:55  CRC=51CBC36F]
+    ..\..\Applications\Proteus\PICC\Devices\18F4550.h       [09-Aug-13 15:40  CRC=A157EDDE]
+
+Source signature=6CEE4863
+
+Units:
+    ask1 (main)
+
+Compiler Settings:
+    Processor:      PIC18F4550
+    Pointer Size:   16
+    ADC Range:      0-1023
+    Opt Level:      9
+    Short,Int,Long: UNSIGNED: 1,8,16
+    Float,Double:   32,32
+    Output file:    Relocatable
+
+Output Files:
+    Errors:      ask1.err
+    Object:      ask1.o
+    Symbols:     ask1.osym

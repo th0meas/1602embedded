@@ -1,0 +1,46 @@
+
+ROM used:   184/32768 (1%)
+            184/32768 (1%) including unused fragments
+
+            0.2 Average locations per line
+            6.6 Average locations per statement
+
+RAM used:   5/2048 (0%) at main() level
+            6/2048 (0%) worst case
+
+Stack used: 1 worst case (1 in main + 0 for interrupts)
+Stack size: 31
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   47    28 100  ask2_3.c
+   67     0   0  main_.h
+  821     0   0  ..\..\Applications\Proteus\PICC\Devices\18F4550.h
+----- -----
+  935    28 Total
+
+Page ROM  %  RAM   Vol Diff  Functions:
+---- --- --- ---   --- ----  ----------
+0     46  12    1             @delay_ms1
+0    134  36    1   576  3.3  main
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               1
+    Statements              28
+    Comments                161
+    Volume (V)              581
+    Difficulty (D)          3.2
+    Effort to implement (E) 1854
+    Time to implement (T)   2 minutes
+    Est Delivered Bugs (B)  0
+    Cyclomatic Complexity   5
+    Maintainability (MI)    119
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-07FFE   180  32584  
+
+
+

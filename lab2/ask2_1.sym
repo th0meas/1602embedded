@@ -1,0 +1,71 @@
+000     @SCRATCH
+001     @SCRATCH
+001     _RETURN_
+002     @SCRATCH
+003     @SCRATCH
+004-012 sequence
+013     main.i
+014     main.@SCRATCH1
+015     main.@SCRATCH2
+016     main.@SCRATCH3
+017     @delay_ms1.P1
+F81     PORTB
+F83     PORTD
+F83     PSP_DATA
+F89     LATB
+F8B     LATD
+FB4.6   C1OUT
+FB4.7   C2OUT
+FBB     CCP_2
+FBB     CCP_2_LOW
+FBC     CCP_2_HIGH
+FBE     CCP_1
+FBE     CCP_1_LOW
+FBF     CCP_1_HIGH
+FE1-FE2 @WRITE_PACKED_MEMORY.P1
+FE1-FE2 @READ_PACKED_MEMORY.P2
+FE9-FEA @WRITE_PROGRAM_MEMORY.P1
+FE9-FEA @WRITE_PACKED_MEMORY.P2
+FE9-FEA @READ_PACKED_MEMORY.P3
+FE9-FEA @READ_PROGRAM_MEMORY.P4
+FF6-FF8 @WRITE_PROGRAM_MEMORY.P1
+FF6-FF8 @READ_PROGRAM_MEMORY.P2
+
+ROM Allocation:
+000004  @delay_ms1
+000030  @cinit1
+000030  main
+000040  @cinit2
+
+Project Directory:
+    D:\Embedded\lab2\
+
+Project Files:
+    ask2_1.c                                                [07-Mar-26 13:03  CRC=1C271657]
+    main_.h                                                 [21-Mar-20 13:55  CRC=51CBC36F]
+    ..\..\Applications\Proteus\PICC\Devices\18F4550.h       [07-Mar-26 12:25  CRC=A157EDDE]
+
+Source signature=B0A2B582
+
+Units:
+    ask2_1 (main)
+
+Compiler Settings:
+    Processor:      PIC18F4550
+    Pointer Size:   16
+    ADC Range:      0-1023
+    Opt Level:      9
+    Short,Int,Long: UNSIGNED: 1,8,16
+    Float,Double:   32,32
+
+Output Files:
+    XREF file:   ask2_1.xsym
+    Errors:      ask2_1.err
+    Ext Symbols: ask2_1.esym
+    INHX32:      ask2_1.hex
+    Symbols:     ask2_1.sym
+    List:        ask2_1.lst
+    Debug/COFF:  ask2_1.cof
+    Project:     ask2_1.ccspjt
+    Call Tree:   ask2_1.tre
+    Statistics:  ask2_1.STA

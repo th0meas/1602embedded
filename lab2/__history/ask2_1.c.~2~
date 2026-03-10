@@ -1,0 +1,14 @@
+   #include <main_.h>
+   
+   #use standard_io (B)
+   #use standard_io (D)
+   
+   #byte PORTB =0xF81
+   #byte PORTD =0xF83
+   #byte LATD = 0xF8B
+   
+void main () {
+
+   
+
+}

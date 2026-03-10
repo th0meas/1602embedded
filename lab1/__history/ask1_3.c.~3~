@@ -1,0 +1,26 @@
+#include <main_.h>
+
+#use standard_io (B)
+#use standard_io (D)
+
+#byte PORTB =0xF81
+#byte PORTD =0xF83
+
+void main() {
+   set_tris_b(0xFF);
+   set_tris_d(0x00);
+   while (TRUE) {
+      
+      int num = PORTB;
+      int name = 7; //ANDREAS == 7
+      num += name;
+      
+      int binarynum[1000];
+      int i = 0;
+      while (num > 0) {
+         binarynum[i] = (num % 2);
+         num = (n / 2);
+         i++;
+      }
+   }      
+}

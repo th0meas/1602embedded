@@ -1,0 +1,30 @@
+   #include <main_.h>
+   
+   #use standard_io (B)
+   #use standard_io (D)
+   
+   #byte PORTB =0xF81
+   #byte PORTD =0xF83
+   #byte LATD = 0xF8B
+   #byte LATB = 0xF89
+   
+void main () {
+     
+     set_tris_b(0x00);
+   //RB7 R 15s -> RB5 G 10s -> RB6 O 2c
+   //RB0 R 3s -> RB2 G 10s -> RB1 O 2s -> RB0 R 12s
+     LATB = 0x00;
+     while (TRUE) {
+         output_high(PIN_B0);
+         delay_ms(3000);
+         output_low(PIN_B0);
+         output_high(PIN_B2);
+         delay_ms(10000);
+         output_low(PIN_B2);
+         output_high(PIN_B1);
+         delay_ms(2000);
+         output_low(PIN_B1);
+         output_high(PIN_B0);
+         delay_ms(12000);
+     }
+}

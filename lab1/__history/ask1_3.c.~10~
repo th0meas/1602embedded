@@ -1,0 +1,41 @@
+#include <main_.h>
+
+#use standard_io (B)
+#use standard_io (D)
+
+#byte PORTB =0xF81
+#byte PORTD =0xF83
+#byte LATD = 0xF8B
+
+void main() {
+   set_tris_b(0xFF); // ??s?d??
+   set_tris_d(0x00); // ???d??
+   
+   int input_val;
+   int name_len = 7; // ANDREAS
+   int total;
+   int count;
+   int i;
+
+   while (TRUE) {
+      input_val = PORTB;
+      total = input_val + name_len;
+      
+      count = 0;
+      // ??e???? t?? 8 bits ????? p??a?a
+      for (i = 0; i < 8; i++) {
+         if (bit_test(total, i)) {
+            count++;
+         }
+      }
+      
+      // ??e???? a?t??t?ta? (count % 2 == 0)
+      if ((count % 2) == 0) {
+         // ?? e??a? ??t??, LSB = 0 (s?µf??a µe t?? e?f???s?)
+         bit_clear(LATD, 0); 
+      } else {
+         // ?? e??a? pe??tt?, LSB = 1
+         bit_set(LATD, 0);   
+      }
+   }
+}
